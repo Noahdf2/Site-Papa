@@ -19,3 +19,14 @@ Ces deux visuels sont chargés directement depuis les serveurs officiels des mar
 - `photo-epi-pip-gants.jpg` : photo de gants de protection publiée sur le site officiel PIP Global Safety. Source : https://us.pipglobal.com/archive/pim/600/11/16-MPT630.jpg
 
 Les visuels EPI présentent des exemples de produits de partenaires. Ils ne constituent pas une garantie de disponibilité d’une référence particulière.
+
+## Équipements lourds et nettoyage
+
+- `compresseur-almig.jpg` : visuel de gamme ALMiG, extrait de la vue officielle des compresseurs à vis. Source : https://www.almig.de/en/products
+- `manutention-pramac.jpg` : visuel officiel Lifter by Pramac, catalogue matériel de manutention. Source : https://www.pramac.com/product-category?folder=2
+- `manutention-haemmerlin.jpg` : visuel produit Haemmerlin, brouette professionnelle Aktiv Premium. Source : https://www.haemmerlin.com/en/wheelbarrows/
+- `scie-imet.jpg` : visuel officiel d’une scie à ruban IMET XT9. Source : https://www.imetsaws.com/en/bandsaws
+- `soudage-kemppi.jpg` : visuel officiel du système de soudage X3 FastMig. Source : https://www.kemppi.com/en/family/x3-fastmig
+- `nettoyage-nilfisk.jpg` : visuel officiel de l’autolaveuse Nilfisk Liberty SC50. Source : https://www.nilfisk.com/en-gb/professional/products/floor-cleaning/liberty-sc50-x51d-obc-ph%2B56104508/
+
+Les visuels illustrent des exemples de produits de marques partenaires. Les références et configurations proposées dépendent de la demande.
