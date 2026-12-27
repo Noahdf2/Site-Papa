@@ -179,35 +179,35 @@
 <script>
     const partenaires = [
   { nom: "Hahn & Kölb", logo: "logos/hahn-kolb.png", desc: "Centrale d'achat et partenaire principal de DDF INDUSTRIES — accès à un très large catalogue de fournitures industrielles.", principal: true },
-  { nom: "Atlas Copco Pneumatic", logo: "logos/atlas-copco.png", desc: "Compresseurs et solutions d'air comprimé." },
+  { nom: "Atlas Copco Pneumatic", logo: "logos/atlas-copco.svg", desc: "Compresseurs et solutions d'air comprimé." },
   { nom: "Almig", logo: "logos/almig.png", desc: "Compresseurs industriels." },
   { nom: "Atos Fluide", logo: "logos/atos-fluide.png", desc: "Composants et systèmes hydrauliques." },
   { nom: "BDS Maschinen", logo: "logos/bds-maschinen.webp", desc: "Machines-outils industrielles." },
-  { nom: "BOSCH", logo: "logos/bosch.png", desc: "Outillage électroportatif professionnel." },
-  { nom: "Cablac", logo: "logos/cablac.png", desc: "Câbles et accessoires de levage." },
+  { nom: "BOSCH", logo: "logos/bosch.svg", desc: "Outillage électroportatif professionnel." },
+  { nom: "Cablac", logo: "logos/cablac.svg", desc: "Câbles et accessoires de levage." },
   { nom: "CEMO France", logo: "logos/cemo.png", desc: "Solutions de stockage de fluides et cuves." },
-  { nom: "Duarib", logo: "logos/duarib.png", desc: "Outillage à main professionnel." },
-  { nom: "Dinse", logo: "logos/dinse.png", desc: "Connectique et accessoires de soudage." },
+  { nom: "Duarib", logo: "logos/duarib.svg", desc: "Outillage à main professionnel." },
+  { nom: "Dinse", logo: "logos/dinse.svg", desc: "Connectique et accessoires de soudage." },
   { nom: "Dogher", logo: "logos/dogher.png", desc: "Outillage professionnel." },
-  { nom: "Fein", logo: "logos/fein.png", desc: "Outillage électroportatif haute performance." },
-  { nom: "Fuji Electric", logo: "logos/fuji-electric.png", desc: "Solutions électriques et automatismes industriels." },
-  { nom: "Gedore", logo: "logos/gedore.png", desc: "Outillage à main de précision." },
+  { nom: "Fein", logo: "logos/fein.svg", desc: "Outillage électroportatif haute performance." },
+  { nom: "Fuji Electric", logo: "logos/fuji-electric.svg", desc: "Solutions électriques et automatismes industriels." },
+  { nom: "Gedore", logo: "logos/gedore.svg", desc: "Outillage à main de précision." },
   { nom: "Haemmerlin", logo: "logos/haemmerlin.png", desc: "Diables, transpalettes et matériel de manutention." },
   { nom: "IMET", logo: "logos/imet.png", desc: "Machines et équipements de soudure." },
   { nom: "IZAR", logo: "logos/izar.png", desc: "Outillage à main." },
   { nom: "Jalatte", logo: "logos/jalatte.png", desc: "Gants et équipements de protection individuelle." },
-  { nom: "Kemppi", logo: "logos/kemppi.png", desc: "Machines et solutions de soudage." },
+  { nom: "Kemppi", logo: "logos/kemppi.svg", desc: "Machines et solutions de soudage." },
   { nom: "Milwaukee", logo: "logos/milwaukee.png", desc: "Outillage électroportatif professionnel." },
   { nom: "MasterLock", logo: "logos/masterlock.png", desc: "Solutions de cadenassage et consignation de sécurité." },
-  { nom: "MDM", logo: "logos/mdm.png", desc: "Fournitures industrielles diverses." },
-  { nom: "MecaLux", logo: "logos/mecalux.png", desc: "Rayonnages et solutions de stockage industriel." },
+  { nom: "MDM", logo: "logos/mdm.svg", desc: "Fournitures industrielles diverses." },
+  { nom: "MecaLux", logo: "logos/mecalux.svg", desc: "Rayonnages et solutions de stockage industriel." },
   { nom: "Metabo", logo: "logos/metabo.png", desc: "Outillage électroportatif professionnel." },
   { nom: "Nilfisk", logo: "logos/nilfisk.png", desc: "Matériel de nettoyage industriel." },
-  { nom: "PIP", logo: "logos/pip.png", desc: "Équipements de protection individuelle." },
-  { nom: "Pramac Lifter", logo: "logos/pramac.png", desc: "Groupes électrogènes et matériel de levage." },
-  { nom: "Pneumax", logo: "logos/pneumax.png", desc: "Composants pneumatiques industriels." },
-  { nom: "Sectoriel", logo: "logos/sectoriel.png", desc: "Fournitures industrielles." },
-  { nom: "SIEON", logo: "logos/sioen.png", desc: "Équipements industriels." },
+  { nom: "PIP", logo: "logos/pip.svg", desc: "Équipements de protection individuelle." },
+  { nom: "Pramac Lifter", logo: "logos/pramac.svg", desc: "Groupes électrogènes et matériel de levage." },
+  { nom: "Pneumax", logo: "logos/pneumax.svg", desc: "Composants pneumatiques industriels." },
+  { nom: "Sectoriel", logo: "logos/sectoriel.svg", desc: "Fournitures industrielles." },
+  { nom: "SIOEN", logo: "logos/sioen.svg", desc: "Équipements industriels." },
   { nom: "SPLUS", logo: "logos/splus.png", desc: "Fournitures et accessoires industriels." },
   { nom: "Sofame", logo: "logos/sofame.png", desc: "Fournitures industrielles." },
   { nom: "Trumph", logo: "logos/trumpf.png", desc: "Machines de découpe et de formage de tôle." }
@@ -233,7 +233,14 @@ listeDoublee.forEach((p) => {
   item.alt = p.nom;
   item.title = p.nom;
   item.className = 'h-12 w-auto object-contain cursor-pointer grayscale hover:grayscale-0 transition duration-300 flex-shrink-0';
-  item.onerror = () => { item.style.display = 'none'; };
+  item.onerror = () => {
+    const fallback = document.createElement('span');
+    fallback.textContent = p.nom;
+    fallback.title = p.nom;
+    fallback.className = 'flex-shrink-0 rounded-md bg-white px-3 py-2 text-sm font-semibold text-slate-700 shadow-sm';
+    fallback.onclick = () => afficherDetail(p);
+    item.replaceWith(fallback);
+  };
   item.onclick = () => afficherDetail(p);
   bande.appendChild(item);
 });
