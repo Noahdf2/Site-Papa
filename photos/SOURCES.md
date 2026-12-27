@@ -30,3 +30,7 @@ Les visuels EPI présentent des exemples de produits de partenaires. Ils ne cons
 - `nettoyage-nilfisk.jpg` : visuel officiel de l’autolaveuse Nilfisk Liberty SC50. Source : https://www.nilfisk.com/en-gb/professional/products/floor-cleaning/liberty-sc50-x51d-obc-ph%2B56104508/
 
 Les visuels illustrent des exemples de produits de marques partenaires. Les références et configurations proposées dépendent de la demande.
+- `maintenance-hahn-kolb.jpg` : couverture du catalogue WERK 2025–2026, publiée par Hahn+Kolb Benelux. Source : https://www.hahn-kolb.nl/media/pictures/2025/DE_Katalog__Titel_WERK_2025-2026_res_wl2_frontpage_580.jpg
+- `maintenance-atos.jpg` : bannière de la page consacrée aux graisses industrielles, publiée par Atos Fluides. Source : https://www.atos-fluides.fr/graisses/
+- `maintenance-izar.jpg` : coffret d’outils coupants IZAR (référence 9406), image du catalogue officiel IZAR. Source : https://www.izartool.com/en/catalogues/izar-industrial-en/milling/finishing-end-mills/9406/67688-1
+- Logos Enerpac, Larzep et visuel hydraulique : site officiel Enerpac, https://www.enerpac.com/en-US/brands/enerpac et https://www.enerpac.com/en-US/brands/larzep
