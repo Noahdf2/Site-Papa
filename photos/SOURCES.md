@@ -5,3 +5,8 @@
 - `cuve-cemo.jpg` : photo d’une cuve CEMO CUBE, publiée sur la fiche produit Max Urech. Source : https://max-urech.shop/de/cube-dieseltank-outdoor-premium-mit-zulassung-fuer-schweiz
 
 Ces images illustrent des produits de marques partenaires. Les références et configurations disponibles sont à confirmer pour chaque demande.
+
+- Photo de perceuse-visseuse Milwaukee M18 (utilisée sur la page Outillage) : visuel produit référencé sur la page officielle Milwaukee. Source : https://fr.milwaukeetool.eu/fr-fr/m18-perceuse-visseuse-compacte/m18-bdd/ (l’image est chargée depuis le serveur d’images officiel Milwaukee).
+- Photo de perceuse-visseuse FEIN ABS 18 Q AS (utilisée sur la page Outillage) : visuel produit référencé sur la page officielle FEIN. Source : https://fein.com/fr_fr/machines/percage-et-vissage/perceuses-visseuses-sans-fil/perceuse-visseuse-sans-fil-abs-18-q-as-71132461000/ (l’image est chargée depuis le serveur d’images officiel FEIN).
+
+Ces deux visuels sont chargés directement depuis les serveurs officiels des marques. Les équipements pneumatiques ne sont pas attribués à Milwaukee ou FEIN sur la page, faute de fournisseur confirmé pour cette famille.
