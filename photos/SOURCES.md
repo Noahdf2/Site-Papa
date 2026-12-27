@@ -13,3 +13,9 @@ Ces deux visuels sont chargés directement depuis les serveurs officiels des mar
 
 - Visuel produit Atlas Copco W2412 : photographie officielle de la clé à chocs pneumatique sur le serveur médias Atlas Copco Scene7. Source de référence : https://www.atlascopco.com/fr-fr/news/atlas-copco-actualites-locales-france/cle-a-chocs-w2412
 - Visuel d’application Atlas Copco W2412 : photographie d’utilisation publiée dans la même actualité officielle Atlas Copco. Source : https://www.atlascopco.com/de-de/news/presse/pro-schlagschrauber-w2412
+
+- `photo-epi-jallatte-jalonyx.jpg` : photo du modèle JALONYX ESD publiée sur la fiche officielle Jallatte. Source : https://www.jallatte.fr/article.php?code=JIJI544
+- `photo-epi-sioen-hedland.jpg` : photo d’un vêtement de protection haute visibilité Sioen, publiée par Sioen dans sa présentation du modèle Hedland. Source : https://sioen.com/en/news/sioen-hedland-bestsellers
+- `photo-epi-pip-gants.jpg` : photo de gants de protection publiée sur le site officiel PIP Global Safety. Source : https://us.pipglobal.com/archive/pim/600/11/16-MPT630.jpg
+
+Les visuels EPI présentent des exemples de produits de partenaires. Ils ne constituent pas une garantie de disponibilité d’une référence particulière.
