@@ -34,3 +34,8 @@ Les visuels illustrent des exemples de produits de marques partenaires. Les réf
 - `maintenance-atos.jpg` : bannière de la page consacrée aux graisses industrielles, publiée par Atos Fluides. Source : https://www.atos-fluides.fr/graisses/
 - `maintenance-izar.jpg` : coffret d’outils coupants IZAR (référence 9406), image du catalogue officiel IZAR. Source : https://www.izartool.com/en/catalogues/izar-industrial-en/milling/finishing-end-mills/9406/67688-1
 - Logos Enerpac, Larzep et visuel hydraulique : site officiel Enerpac, https://www.enerpac.com/en-US/brands/enerpac et https://www.enerpac.com/en-US/brands/larzep
+
+- Visuel Hahn+Kolb de remplacement (page Maintenance) : image d’atelier publiée sur le site Hahn+Kolb Inde. Source : https://www.hahn-kolb.in/media/pictures/catalogue/HK_Katalog_Gesamt_23-24_EN-1_res_wl2_frontpage_580.jpg
+- La page Levage renvoie vers les gammes officielles de PFEIFER (câbles, élingues et accessoires), Pramac Lifter (transpalettes) et BAUER Südlohn (équipements de manutention). Sources : https://www.pfeifer.info/en/products/load-lifting-attachments-and-turnover-devices/ ; https://www.pramac.com/product-category?folder=9 ; https://www.bauer-suedlohn.de/fr/materiel-de-manutention/
+- Les fichiers `logos/pfeifer-wordmark.svg` et `logos/bauer-wordmark.svg` sont des repères typographiques locaux pour identifier les nouveaux partenaires dans le bandeau; ce ne sont pas des fichiers de logo officiels.
+- La section EPI présente des cadenas et accessoires de consignation Master Lock. Source de gamme : https://www.masterlock.eu/business/safety-lockout-tagout.
