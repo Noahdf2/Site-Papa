@@ -10,3 +10,6 @@ Ces images illustrent des produits de marques partenaires. Les références et c
 - Photo de perceuse-visseuse FEIN ABS 18 Q AS (utilisée sur la page Outillage) : visuel produit référencé sur la page officielle FEIN. Source : https://fein.com/fr_fr/machines/percage-et-vissage/perceuses-visseuses-sans-fil/perceuse-visseuse-sans-fil-abs-18-q-as-71132461000/ (l’image est chargée depuis le serveur d’images officiel FEIN).
 
 Ces deux visuels sont chargés directement depuis les serveurs officiels des marques. La section pneumatique met en avant Atlas Copco, partenaire confirmé par DDFINDUSTRIES. Sources pour la gamme pneumatique : https://www.atlascopco.com/fr-fr/itba/plp/pro-series et https://www.atlascopco.com/fr-fr/itba/products/material-removal-tools.
+
+- Visuel produit Atlas Copco W2412 : photographie officielle de la clé à chocs pneumatique sur le serveur médias Atlas Copco Scene7. Source de référence : https://www.atlascopco.com/fr-fr/news/atlas-copco-actualites-locales-france/cle-a-chocs-w2412
+- Visuel d’application Atlas Copco W2412 : photographie d’utilisation publiée dans la même actualité officielle Atlas Copco. Source : https://www.atlascopco.com/de-de/news/presse/pro-schlagschrauber-w2412
